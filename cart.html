@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+
+<body>
+
+
+
+  <header class="header" data-header>
+    <div class="container">
+      <a href="index.html" class="logo">
+        <h1>Clothing Store</h1>
+      </a>
+
+      <nav class="navbar" data-navbar>
+        <button class="close-menu" data-nav-toggler aria-label="close menu">
+          <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+        </button>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+          <li class="active">
+            <a href="cart.html">
+              <ion-icon name="cart-outline"></ion-icon>
+              <span id="cartAmount">0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <button class="open-menu" data-nav-toggler aria-label="open menu">
+        <ion-icon name="menu-outline" aria-hidden="true"></ion-icon>
+      </button>
+    </div>
+    <div class="overlay" data-nav-toggler data-overlay></div>
+  </header>
+
+
+  <section class="cart" id="cart">
+    <div class="container">
+
+      <h2 id="totalBill"></h2>
+
+      <div class="cart-wrapper" id="cart-wrapper">
+
+        <!-- <div class="cart-item">
+          <div class="left">
+            <img src="./Images/chain.avif" alt="">
+          </div>
+          <div class="right">
+            <h3 class="title">Black Coat</h3>
+            <h4 class="pri">$45</h4>
+            <button class="remove-cart">
+              <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+            </button>
+            <div class="price-wrapper">
+              <div class="price-child">
+                <button>
+                  <ion-icon name="remove-outline"></ion-icon>
+                </button>
+                <p class="quantity">0</p>
+                <button>
+                  <ion-icon name="add-outline"></ion-icon>
+                </button>
+              </div>
+            </div>
+            <h4>$70</h4>
+
+          </div>
+        </div> -->
+      </div>
+
+    </div>
+  </section>
+
+
+
+
+  <script src="./src/Data.js"></script>
+  <script src="./src/cart.js"></script>
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>

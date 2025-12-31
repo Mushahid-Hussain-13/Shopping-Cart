@@ -1,0 +1,72 @@
+const productItemData = [
+  {
+    id: 1,
+    img: "./Images/black-coat.avif",
+    title: "Black Coat",
+    desc: "Elegant black coat with premium fabric and modern fit",
+    price: "70",
+  },
+  {
+    id: 2,
+    img: "./Images/blue-jeans.avif",
+    title: "Blue Jeans",
+    desc: "Classic blue jeans with comfortable fit and everyday style",
+    price: "45",
+  },
+  {
+    id: 3,
+    img: "./Images/hats.avif",
+    title: "Hat",
+    desc: "Stylish hat with clean design and all-day comfort",
+    price: "20",
+  },
+  {
+    id: 4,
+    img: "./Images/nike-shoes.avif",
+    title: "Nike Shoes",
+    desc: "Nike shoes with lightweight comfort and modern sporty design",
+    price: "90",
+  },
+  {
+    id: 5,
+    img: "./Images/sun-glasses.avif",
+    title: "Sun Glasses",
+    desc: "Trendy sunglasses with UV protection and sleek modern style",
+    price: "30",
+  },
+  {
+    id: 6,
+    img: "./Images/t-shirt.avif",
+    title: "T-Shirt",
+    desc: "Comfortable T-shirt with soft fabric and casual everyday style",
+    price: "60",
+  },
+  {
+    id: 7,
+    img: "./Images/overcoat.avif",
+    title: "Overcoat",
+    desc: "Warm overcoat with elegant design and comfortable fit",
+    price: "120",
+  },
+  {
+    id: 8,
+    img: "./Images/chain.avif",
+    title: "Neck Chain",
+    desc: "Stylish neck chain with premium finish and shine",
+    price: "25",
+  },
+  {
+    id: 9,
+    img: "./Images/watch.avif",
+    title: "Watch",
+    desc: "Elegant hand watch with sleek design and durable build",
+    price: "60",
+  },
+  {
+    id: 10,
+    img: "./Images/ring.avif",
+    title: "Diamond Ring",
+    desc: "Sparkling diamond ring with timeless elegance and style",
+    price: "150",
+  }
+];
